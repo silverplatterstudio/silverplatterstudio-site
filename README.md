@@ -7,3 +7,5 @@ The Silver Platter Studio website, served by GitHub Pages.
 - `CNAME`: the custom domain for GitHub Pages
 
 Update the privacy policy, including its effective date, whenever an app starts collecting new information.
+- `images/logo.svg`: the Engraved platter logo (its S is the Cinzel letter, drawn as a shape so it works without the font). `favicon.png` and `apple-touch-icon.png` are rendered from it.
+- `fonts/`: Cinzel Bold for the wordmark, served from this site, under the SIL Open Font License (`fonts/OFL.txt`).
